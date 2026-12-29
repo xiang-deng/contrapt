@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A question or an idea
+    url: https://github.com/xiang-deng/contrapt/discussions
+    about: Ask, suggest something, or show a machine.

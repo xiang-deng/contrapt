@@ -1,0 +1,31 @@
+name: Something is broken
+description: On the website or in your AI app
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Everybody can read this, so leave out email addresses and private links. For your account or your data, write to hello@contrapt.io.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what did you expect? A screenshot helps.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options: [On the website, In ChatGPT, In Claude, In another AI app]
+    validations:
+      required: true
+  - type: input
+    id: machine
+    attributes:
+      label: Link to the machine
+      placeholder: https://contrapt.io/r/...
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Chrome on Windows, Safari on an iPhone, ...
